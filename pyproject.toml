@@ -16,7 +16,7 @@ classifiers = ["Private :: Do Not Upload"]
 dependencies = [
     "mcp>=2.4,<3",
     "tzdata; sys_platform == 'win32'",
-    "workclock>=0.5",
+    "workclock>=0.6",
 ]
 
 [project.scripts]
